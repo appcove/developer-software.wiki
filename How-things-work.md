@@ -1,5 +1,5 @@
 
-- Source code is added to the `sources` directory via `git submodule add <github url>` or updated and committed to `master`
+- Source code is added to the `sources` directory via `git submodule add <github url>` or updated, then is committed to `master`
 - When a push on master is detected a custom GitHub action `Build the sources` is activated
 
 ### How does `Build the sources` work?
